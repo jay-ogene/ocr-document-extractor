@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Models
+*.pt
+*.onnx
+*.engine
+*.tflite
+models/*.pt
+
+# Data
+datasets/
+data/*.jpg
+data/*.png
+
+# Outputs
+runs/
+outputs/
+*.mp4
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
